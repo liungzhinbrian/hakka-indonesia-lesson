@@ -901,3 +901,21 @@ html,body{font-size:18px}
 .side-migration-choices{margin-top:0}
 .side-migration-choices button.active{background:#1d6474;border-color:#1d6474;color:#fff}
 .side-migration-choices button.active small{color:#d5ecee}
+/* 頂端工具列放大（寬螢幕）：工具鈕、腔調鈕、站別導覽與標題一起加大，投影時較容易看清與點選。 */
+@media(min-width:901px){
+  .topbar{row-gap:10px;padding-top:11px;padding-bottom:12px}
+  .topbar .breadcrumb,.topbar .breadcrumb .site-full-name{font-size:16px}
+  .topbar .site-credit{font-size:12px}
+  .topbar-heading .theme-animation-launch{font-size:16px;padding:9px 14px}
+  .topbar-heading .icon-button{font-size:20px;min-width:42px;padding:7px 10px}
+  .top-pager{gap:7px}
+  .top-pager button{min-height:40px;font-size:16px;padding:7px 13px;border-radius:10px}
+  .top-pager-progress{min-width:66px}
+  .top-pager-progress .progress-text{font-size:14px}
+  .top-pager-progress .progress-track{width:60px;height:4px}
+  .topbar .top-actions{gap:7px}
+  .topbar .top-actions .top-button{font-size:16px;padding:9px 13px;border-radius:10px}
+  .topbar .top-actions .dialect{font-size:16px;padding:8px 14px}
+  .topbar .top-actions .icon-button{font-size:20px;padding:6px 10px;min-width:42px}
+  .topbar .top-actions .tool-launchers{gap:6px;padding-left:10px}
+}

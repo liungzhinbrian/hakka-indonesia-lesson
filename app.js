@@ -13,7 +13,7 @@
     {name:'元宵文化',sub:'臺灣與山口洋',time:'29～35分鐘',heading:'元宵節，原來可以這樣過！',lead:'從臺灣客庄到印尼山口洋，看看節慶如何展現地方特色。'},
     {name:'海外客語',sub:'聽見山口洋',time:'35～38分鐘',heading:'隔著海洋，還聽得見熟悉的客話嗎？',lead:'聽聽臺灣海陸客語與山口洋河婆客語，有哪些熟悉或不同的地方。'},
     {name:'語言傳承',sub:'政策、家庭與社區',time:'38～44分鐘',heading:'客家人不少，為什麼客語仍面臨傳承挑戰？',lead:'從語言政策與家庭生活，認識海外客語的使用環境與傳承。'},
-    {name:'文化統整',sub:'保留、改變、融合',time:'44～50分鐘',heading:'飄洋過海之後，客家文化變了嗎？',lead:'回顧飲食、節慶與語言的線索，說明文化如何延續、改變與融合。'}
+    {name:'文化統整',sub:'保留、改變、融合',time:'44～50分鐘',heading:'漂洋過海之後，客家文化變了嗎？',lead:'回顧飲食、節慶與語言的線索，說明文化如何延續、改變與融合。'}
   ];  /* 固定播放教師提供的臺灣海陸及山口洋河婆客語語料。 */
   const BUILTIN_AUDIO = {tw:'assets/audio/taiwan-hailu', id:'assets/audio/singkawang-hopo'};
   const LANFANG_YOUTUBE = 'https://www.youtube.com/watch?v=pwxlliP1mqQ';
@@ -773,7 +773,7 @@
     <section class="panel"><div class="micro-label">最後的文化提問</div><h2 class="question">你今天最有印象的是哪一個例子？<br>它讓你想到「保留、改變」還是「融合」？</h2>
       <div class="grid3 reflection-grid">${cards.map(c=>`<details class="reflection-reveal"><summary><strong>${c.name}</strong><span class="reflection-expand-icon" aria-hidden="true">＋</span></summary><div class="reflection-reveal-body"><p>${c.desc}</p><p>${c.example}</p></div></details>`).join('')}</div>
     </section>
-    <section class="panel soft"><div class="micro-label">課程總結</div><div class="lesson-outro">飄洋過海，客家文化在不同地方繼續生活。</div><p>臺灣與印尼的客家人有歷史連結，也有各自的社會環境與文化發展。</p></section>`;
+    <section class="panel soft"><div class="micro-label">課程總結</div><div class="lesson-outro">漂洋過海，客家文化在不同地方繼續生活。</div><p>臺灣與印尼的客家人有歷史連結，也有各自的社會環境與文化發展。</p></section>`;
   }
   function updateAudioPlayers(){}
   const vocabPinyin={
